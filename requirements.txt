@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+scipy
+# needed for the real experiments (downloads weights on first use, ~100s of MB):
+tabpfn>=2.0
